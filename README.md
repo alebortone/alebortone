@@ -1,29 +1,80 @@
-# 👋 Olá, eu sou Alexandre Bortone  
+# 👋 Olá, eu sou Alexandre Bortone
 
-🎓 Estudante do 4º período de **Sistemas de Informação** na UFLA  
-💡 Interesse em **Desenvolvimento de Software** e **Web**  
-🚀 Atualmente aprimorando conhecimentos em **Java** e **Programação Orientada a Objetos**, **Python** e no desevolvimento **Front-End**  
+💻 Desenvolvedor Full Stack na **mgCode**
+🎓 Estudante do **4º período de Sistemas de Informação** na Universidade Federal de Lavras (UFLA)
 
----
+Tenho paixão por desenvolvimento de software, arquitetura de sistemas e criação de soluções que realmente resolvem problemas. Atualmente atuo no desenvolvimento de aplicações web, participando da construção de sistemas utilizando tecnologias modernas no front-end e back-end.
 
-## 🔧 Tecnologias & Ferramentas
-- **Linguagens**: C++, Java, Python  
-- **Conceitos**: Estruturas de Dados, POO, Algoritmos  
-- **Ferramentas**: Git & GitHub, Logisim  
-- **Futuro foco**: Desenvolvimento Web  
+Estou sempre buscando aprender novas tecnologias, melhorar minhas habilidades e escrever código limpo, organizado e escalável.
 
 ---
 
-## 🌱 Atualmente
-- Desenvolvendo projetos acadêmicos e pessoais para consolidar fundamentos  
-- Conectando teoria da universidade a aplicações práticas  
-- Explorando caminhos para atuar em **desenvolvimento de software** e **soluções web**  
+# 🚀 Stack Principal
+
+### Front-end
+- React
+- TypeScript
+- JavaScript
+- Vite
+- Tailwind CSS
+- Material UI
+
+### Back-end
+- C#
+- ASP.NET Core
+- NestJS
+- Node.js
+- REST APIs
+
+### Banco de Dados
+- PostgreSQL
+- SQL
+- TypeORM
+- Entity Framework
+
+### Ferramentas
+- Git
+- GitHub
+- VS Code
+- Postman
+- Docker
 
 ---
 
-## 📫 Conecte-se comigo
-[LinkedIn](https://www.linkedin.com) | [Email](mailto:seuemail@email.com) | [Instagram](https://www.instagram.com/alebortone_/)
+# 📚 Atualmente estudando
+
+- Clean Architecture
+- Design Patterns
+- Arquitetura de Software
+- React Native (Expo)
+- Performance de aplicações
+- Desenvolvimento Mobile
 
 ---
 
-✨ Sempre aberto a aprender, evoluir e compartilhar conhecimento!
+# 🎯 Objetivos
+
+- Construir aplicações escaláveis
+- Evoluir como Desenvolvedor Full Stack
+- Aprimorar conhecimentos em Arquitetura de Software
+- Contribuir para projetos de impacto
+- Aprender continuamente
+
+---
+
+
+# 📫 Contato
+
+📍 Perdões - Minas Gerais - Brasil
+
+📧 **alexandrebortone2015@gmail.com**
+
+💼 LinkedIn:
+www.linkedin.com/in/alexandre-bortone
+
+🐙 GitHub:
+github.com/mgcodebr
+
+---
+
+> "Código limpo, aprendizado contínuo e colaboração são a base para construir grandes soluções."
