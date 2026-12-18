@@ -1,92 +1,80 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Alexandre Bortone — Desenvolvedor Full Stack">
   <defs>
-    <radialGradient id="echo" cx="880" cy="40" r="330" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#cfe3e8" stop-opacity="0.55"/>
-      <stop offset="0.35" stop-color="#7d969e" stop-opacity="0.38"/>
-      <stop offset="0.8" stop-color="#3a4a50" stop-opacity="0.30"/>
-      <stop offset="1" stop-color="#141c20" stop-opacity="0.2"/>
-    </radialGradient>
-    <clipPath id="fan">
-      <path d="M865 66 L720 317 A320 320 0 0 0 1040 317 L895 66 A30 30 0 0 1 865 66 Z"/>
-    </clipPath>
-    <filter id="speckle" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.9 0.35" numOctaves="2" seed="7"/>
-      <feColorMatrix type="matrix" values="0 0 0 0 0.85  0 0 0 0 0.92  0 0 0 0 0.95  0 0 0 1.6 -0.75"/>
-    </filter>
-    <filter id="soft"><feGaussianBlur stdDeviation="9"/></filter>
-    <linearGradient id="sweep" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#4fd1c5" stop-opacity="0.9"/>
-      <stop offset="1" stop-color="#4fd1c5" stop-opacity="0"/>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#1a262c"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#05080b" stop-opacity="1"/>
+      <stop offset="0.45" stop-color="#05080b" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#05080b" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
   <rect x="0.5" y="0.5" width="1199" height="399" rx="12" fill="#05080b" stroke="#16232a"/>
+  <rect x="1" y="1" width="1198" height="398" rx="12" fill="url(#dots)"/>
+  <rect x="1" y="1" width="640" height="398" rx="12" fill="url(#fade)"/>
 
-  <!-- imagem: leque de ultrassom -->
-  <g clip-path="url(#fan)">
-    <rect x="700" y="30" width="360" height="300" fill="url(#echo)"/>
-    <rect x="700" y="30" width="360" height="300" filter="url(#speckle)" opacity="0.55"/>
-    <ellipse cx="872" cy="215" rx="74" ry="40" fill="#020405" opacity="0.85" filter="url(#soft)"/>
-    <ellipse cx="955" cy="150" rx="30" ry="18" fill="#020405" opacity="0.6" filter="url(#soft)"/>
-    <path d="M760 262 Q872 300 985 255" fill="none" stroke="#e6f1f4" stroke-opacity="0.35" stroke-width="3" filter="url(#soft)"/>
-    <path d="M790 120 Q880 95 975 118" fill="none" stroke="#e6f1f4" stroke-opacity="0.25" stroke-width="2"/>
-    <g>
-      <rect x="878" y="40" width="4" height="300" fill="url(#sweep)" opacity="0.55"/>
-      <animateTransform attributeName="transform" type="rotate" values="-30 880 40;30 880 40;-30 880 40" dur="7s" repeatCount="indefinite"/>
-    </g>
-  </g>
-  <path d="M865 66 L720 317 A320 320 0 0 0 1040 317 L895 66 A30 30 0 0 1 865 66 Z" fill="none" stroke="#2b3b42"/>
-
-  <!-- texto gravado no pixel + máscara do modo ensino -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
-    <text x="640" y="62" font-size="12" fill="#9fb3bd" opacity="0.5">PACIENTE</text>
-    <rect x="704" y="50" width="96" height="16" fill="#9fb3bd" opacity="0.18"/>
-    <rect x="699" y="46" width="106" height="24" fill="#05080b" fill-opacity="0.7" stroke="#4fd1c5" stroke-dasharray="4 3"/>
-    <text x="805" y="84" font-size="10" fill="#4fd1c5" text-anchor="end">máscara sugerida</text>
+  <!-- grafo de branches -->
+  <g fill="none" stroke-width="3" stroke-linecap="round">
+    <!-- main -->
+    <path d="M560 110 H1110" stroke="#4fd1c5"/>
+    <!-- develop -->
+    <path d="M600 110 C640 110 640 200 680 200 H1000 C1040 200 1040 110 1080 110" stroke="#a78bfa"/>
+    <path d="M1000 200 H1110" stroke="#a78bfa" opacity="0.35" stroke-dasharray="2 8"/>
+    <!-- feature -->
+    <path d="M740 200 C780 200 780 290 820 290 H900 C940 290 940 200 980 200" stroke="#c6f36b"/>
+    <path d="M860 200 C890 200 890 290 920 290" stroke="none"/>
+    <!-- fluxo animado na feature -->
+    <path d="M740 200 C780 200 780 290 820 290 H900 C940 290 940 200 980 200" stroke="#05080b" stroke-width="3" stroke-dasharray="6 26">
+      <animate attributeName="stroke-dashoffset" values="0;-64" dur="1.6s" repeatCount="indefinite"/>
+    </path>
   </g>
 
-  <!-- cruz de mira -->
-  <g stroke="#c6f36b" stroke-width="1.2" opacity="0.8">
-    <line x1="872" y1="200" x2="872" y2="208"/><line x1="872" y1="222" x2="872" y2="230"/>
-    <line x1="857" y1="215" x2="865" y2="215"/><line x1="879" y1="215" x2="887" y2="215"/>
+  <g stroke="#05080b" stroke-width="3">
+    <circle cx="600" cy="110" r="8" fill="#4fd1c5"/>
+    <circle cx="760" cy="110" r="8" fill="#4fd1c5"/>
+    <circle cx="920" cy="110" r="8" fill="#4fd1c5"/>
+    <circle cx="1080" cy="110" r="10" fill="#4fd1c5"/>
+
+    <circle cx="700" cy="200" r="7" fill="#a78bfa"/>
+    <circle cx="740" cy="200" r="7" fill="#a78bfa"/>
+    <circle cx="860" cy="200" r="7" fill="#a78bfa"/>
+    <circle cx="980" cy="200" r="8" fill="#a78bfa"/>
+
+    <circle cx="830" cy="290" r="7" fill="#c6f36b"/>
+    <circle cx="865" cy="290" r="7" fill="#c6f36b"/>
+    <circle cx="900" cy="290" r="7" fill="#c6f36b"/>
+  </g>
+  <circle cx="1080" cy="110" r="10" fill="none" stroke="#4fd1c5" stroke-width="2">
+    <animate attributeName="r" values="10;22" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.8;0" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13">
+    <text x="1122" y="115" fill="#4fd1c5">main</text>
+    <text x="1122" y="205" fill="#a78bfa" opacity="0.7">develop</text>
+    <text x="912" y="318" fill="#c6f36b" text-anchor="middle">feature</text>
+    <text x="1080" y="84" fill="#6f8791" text-anchor="middle">deploy</text>
+    <text x="760" y="84" fill="#3d525b" text-anchor="middle">a1f3c9e</text>
+    <text x="920" y="84" fill="#3d525b" text-anchor="middle">7be04d2</text>
   </g>
 
-  <!-- régua -->
-  <g stroke="#3d525b">
-    <line x1="1140" y1="100" x2="1140" y2="320"/>
-    <line x1="1140" y1="100" x2="1152" y2="100"/><line x1="1140" y1="122" x2="1146" y2="122"/>
-    <line x1="1140" y1="144" x2="1146" y2="144"/><line x1="1140" y1="166" x2="1146" y2="166"/>
-    <line x1="1140" y1="188" x2="1146" y2="188"/><line x1="1140" y1="210" x2="1152" y2="210"/>
-    <line x1="1140" y1="232" x2="1146" y2="232"/><line x1="1140" y1="254" x2="1146" y2="254"/>
-    <line x1="1140" y1="276" x2="1146" y2="276"/><line x1="1140" y1="298" x2="1146" y2="298"/>
-    <line x1="1140" y1="320" x2="1152" y2="320"/>
-  </g>
-
-  <!-- sobreposições dos cantos -->
+  <!-- cantos -->
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#6f8791" letter-spacing="0.5">
-    <text x="28" y="36" fill="#9fb3bd">BORTONE^ALEXANDRE</text>
-    <text x="28" y="55">ID: alebortone</text>
-    <text x="28" y="74">PERDÕES · MG · BR</text>
-
-    <text x="1172" y="36" text-anchor="end" fill="#9fb3bd">mgCode</text>
-    <text x="1172" y="55" text-anchor="end">DESENVOLVEDOR FULL STACK</text>
-    <text x="1172" y="74" text-anchor="end">SI · UFLA · 5º PERÍODO</text>
-
-    <text x="28" y="356">W: .NET   L: TypeScript</text>
-    <text x="28" y="375">SÉRIE 1/1 · PERFIL</text>
-
-    <text x="1172" y="356" text-anchor="end">C# · REACT · NESTJS · POSTGRESQL</text>
-    <text x="1172" y="375" text-anchor="end">10 cm</text>
+    <text x="28" y="36" fill="#9fb3bd">alebortone</text>
+    <text x="1172" y="36" text-anchor="end">SI · UFLA · 5º PERÍODO</text>
+    <text x="28" y="376">$ git log --graph --author=alebortone</text>
+    <text x="1172" y="376" text-anchor="end">PERDÕES · MG</text>
   </g>
 
   <!-- nome -->
   <g font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
-    <text x="70" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#4fd1c5" letter-spacing="3">ESTUDO · PERFIL DO DESENVOLVEDOR</text>
+    <text x="70" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#4fd1c5" letter-spacing="3">DESENVOLVEDOR FULL STACK</text>
     <text x="66" y="200" font-size="58" font-weight="700" fill="#e6f1f4">Alexandre</text>
     <text x="66" y="258" font-size="58" font-weight="700" fill="#4fd1c5">Bortone</text>
-    <text x="70" y="296" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#9fb3bd">full stack · .NET e TypeScript</text>
-    <text x="70" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#6f8791">software de saúde em produção</text>
-    <rect x="334" y="306" width="9" height="17" fill="#4fd1c5">
+    <text x="70" y="296" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#9fb3bd">C# · .NET · NestJS · React · TypeScript</text>
+    <text x="70" y="320" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#6f8791">sistemas de gestão em produção</text>
+    <rect x="346" y="306" width="9" height="17" fill="#4fd1c5">
       <animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/>
     </rect>
   </g>
