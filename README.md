@@ -1,80 +1,72 @@
-# 👋 Olá, eu sou Alexandre Bortone
+<img src="./assets/header.svg" alt="Alexandre Bortone — Desenvolvedor Full Stack" width="100%" />
 
-💻 Desenvolvedor Full Stack na **mgCode**
-🎓 Estudante do **4º período de Sistemas de Informação** na Universidade Federal de Lavras (UFLA)
+<br />
 
-Tenho paixão por desenvolvimento de software, arquitetura de sistemas e criação de soluções que realmente resolvem problemas. Atualmente atuo no desenvolvimento de aplicações web, participando da construção de sistemas utilizando tecnologias modernas no front-end e back-end.
+Desenvolvedor full stack na **mgCode** e estudante do 5º período de Sistemas de Informação na **UFLA**.
 
-Estou sempre buscando aprender novas tecnologias, melhorar minhas habilidades e escrever código limpo, organizado e escalável.
+Trabalho com **C# / .NET** e **NestJS** no back-end e **React + TypeScript** no front, em sistemas que clínicas e academias usam todo dia. A maior parte do meu tempo hoje vai para o **mgHealth**, uma plataforma de gestão para clínicas de diagnóstico por imagem: laudos, agenda, financeiro e o visualizador de exames.
 
----
+Gosto de regra de negócio bem resolvida: o laudo que não pode travar, a cobrança que não pode sair duas vezes, o dado do paciente que não pode vazar.
 
-# 🚀 Stack Principal
+<br />
 
-### Front-end
-- React
-- TypeScript
-- JavaScript
-- Vite
-- Tailwind CSS
-- Material UI
+## O que tenho construído
 
-### Back-end
-- C#
-- ASP.NET Core
-- NestJS
-- Node.js
-- REST APIs
+### mgHealth · gestão para clínicas de imagem
+`C#` `.NET` `React` `TypeScript` `PostgreSQL` `Hangfire` `Docker`
 
-### Banco de Dados
-- PostgreSQL
-- SQL
-- TypeORM
-- Entity Framework
+- **Fluxo de laudos e SLA**: validação com tempo de arrependimento, liberação de laudos travados e bloqueio de recálculo de SLA em estudos encerrados.
+- **Trilha de auditoria**: toda ação em estudo ou laudo grava histórico, com o motivo de cada recusa e os campos que mudaram em cada edição.
+- **Cobrança pelo WhatsApp**: envio de carnês pela API oficial da Meta, status de entrega por webhook, Pix reaproveitável e reenvio em massa em segundo plano com cadência.
+- **Dashboard operacional**: validação × SLA por evento, com índices pensados para as consultas do painel.
+- **Módulos por pacote contratado**: telas e jobs ligados conforme o plano de cada clínica; interface em três idiomas.
 
-### Ferramentas
-- Git
-- GitHub
-- VS Code
-- Postman
-- Docker
+### Visualizador DICOM · pacote React
+`React` `TypeScript` `DICOMweb` `OCR` `Vitest`
 
----
+- **Modo ensino**: o médico cobre os dados do paciente gravados nos pixels da imagem e gera uma cópia anonimizada do exame para aulas.
+- **OCR local** que encontra texto gravado na imagem e sugere as máscaras, com escopo por série ou por imagem e aviso quando sobra texto descoberto.
+- Testes com Vitest e Testing Library, versionamento semântico e publicação no GitHub Packages.
 
-# 📚 Atualmente estudando
+### proFit · gestão de academias
+`NestJS` `React` `TypeScript` `PostgreSQL`
 
-- Clean Architecture
-- Design Patterns
-- Arquitetura de Software
-- React Native (Expo)
-- Performance de aplicações
-- Desenvolvimento Mobile
+- Notificações em tempo real com **Server-Sent Events**.
+- Rotina de sincronização agendada com o controle de acesso e validação de reconhecimento facial na catraca.
+- Relatório de acessos, controle financeiro e cadastro de alunos com validação de CPF.
 
----
+<br />
 
-# 🎯 Objetivos
+## Projetos pessoais
 
-- Construir aplicações escaláveis
-- Evoluir como Desenvolvedor Full Stack
-- Aprimorar conhecimentos em Arquitetura de Software
-- Contribuir para projetos de impacto
-- Aprender continuamente
+| Projeto | O que é | Stack |
+| :--- | :--- | :--- |
+| **[ApiEmployee](https://github.com/alebortone/ApiEmployee)** | API de gestão de funcionários em Clean Architecture, com JWT e Repository Pattern. | `.NET` `EF Core` `PostgreSQL` `Swagger` |
+| **[auth-manager](https://github.com/alebortone/auth-manager)** | Gerenciador de usuários e tarefas full stack, com autenticação JWT e rotas protegidas. | `NestJS` `TypeORM` `React` `Vite` |
+| **ERP agrícola** *(privado)* | Migração de um ERP em Python para NestJS + React. | `NestJS` `React` `TypeScript` |
+| **[Projetos Java · UFLA](https://github.com/alebortone/Projeitos-Java-Ufla)** | Exercícios de Programação Orientada a Objetos da faculdade. | `Java` |
 
----
+<br />
 
+## Stack
 
-# 📫 Contato
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,react,nestjs,nodejs,postgres,docker,materialui,vite,java,git&theme=dark&perline=12" alt="C#, .NET, TypeScript, React, NestJS, Node.js, PostgreSQL, Docker, Material UI, Vite, Java, Git" />
+</p>
 
-📍 Perdões - Minas Gerais - Brasil
+<br />
 
-📧 **alexandrebortone2015@gmail.com**
+## Como eu trabalho
 
-💼 LinkedIn:
-www.linkedin.com/in/alexandre-bortone
+- **Camadas separadas**: domínio, casos de uso e infraestrutura, tanto em .NET quanto em NestJS.
+- **PRs pequenos**, com commits que dizem o que mudou e por quê.
+- **Desenvolvimento assistido por IA** no dia a dia, com o Claude Code e um `CLAUDE.md` mantido junto com o código, para que as regras do projeto valham para quem estiver programando.
 
-🐙 GitHub:
-github.com/mgcodebr
+<br />
 
----
+## Contato
 
-> "Código limpo, aprendizado contínuo e colaboração são a base para construir grandes soluções."
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexandre-bortone)
+[![Email](https://img.shields.io/badge/Email-1f2a30?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alexandrebortone2015@gmail.com)
+
+<sub>Perdões, MG</sub>
