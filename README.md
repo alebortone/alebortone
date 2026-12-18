@@ -4,36 +4,15 @@
 
 Desenvolvedor full stack na **mgCode** e estudante do 5º período de Sistemas de Informação na **UFLA**.
 
-Trabalho com **C# / .NET** e **NestJS** no back-end e **React + TypeScript** no front, em sistemas que clínicas e academias usam todo dia. A maior parte do meu tempo hoje vai para o **mgHealth**, uma plataforma de gestão para clínicas de diagnóstico por imagem: laudos, agenda, financeiro e o visualizador de exames.
-
-Gosto de regra de negócio bem resolvida: o laudo que não pode travar, a cobrança que não pode sair duas vezes, o dado do paciente que não pode vazar.
+Atuo em sistemas de gestão, principalmente em um **RIS** (*Radiology Information System*): o sistema que organiza o dia a dia de uma clínica de diagnóstico por imagem, do agendamento do exame até a entrega do laudo. Trabalho do back-end ao front, com **C# / .NET**, **NestJS** e **React + TypeScript**.
 
 <br />
 
-## O que tenho construído
+## Experiência
 
-### mgHealth · gestão para clínicas de imagem
-`C#` `.NET` `React` `TypeScript` `PostgreSQL` `Hangfire` `Docker`
+**mgCode** · Desenvolvedor Full Stack
 
-- **Fluxo de laudos e SLA**: validação com tempo de arrependimento, liberação de laudos travados e bloqueio de recálculo de SLA em estudos encerrados.
-- **Trilha de auditoria**: toda ação em estudo ou laudo grava histórico, com o motivo de cada recusa e os campos que mudaram em cada edição.
-- **Cobrança pelo WhatsApp**: envio de carnês pela API oficial da Meta, status de entrega por webhook, Pix reaproveitável e reenvio em massa em segundo plano com cadência.
-- **Dashboard operacional**: validação × SLA por evento, com índices pensados para as consultas do painel.
-- **Módulos por pacote contratado**: telas e jobs ligados conforme o plano de cada clínica; interface em três idiomas.
-
-### Visualizador DICOM · pacote React
-`React` `TypeScript` `DICOMweb` `OCR` `Vitest`
-
-- **Modo ensino**: o médico cobre os dados do paciente gravados nos pixels da imagem e gera uma cópia anonimizada do exame para aulas.
-- **OCR local** que encontra texto gravado na imagem e sugere as máscaras, com escopo por série ou por imagem e aviso quando sobra texto descoberto.
-- Testes com Vitest e Testing Library, versionamento semântico e publicação no GitHub Packages.
-
-### proFit · gestão de academias
-`NestJS` `React` `TypeScript` `PostgreSQL`
-
-- Notificações em tempo real com **Server-Sent Events**.
-- Rotina de sincronização agendada com o controle de acesso e validação de reconhecimento facial na catraca.
-- Relatório de acessos, controle financeiro e cadastro de alunos com validação de CPF.
+Desenvolvimento e manutenção de sistemas de gestão em produção, nas áreas de saúde e academias: APIs em .NET e NestJS, interfaces em React, banco PostgreSQL, deploy com Docker e integrações com serviços externos.
 
 <br />
 
@@ -41,10 +20,15 @@ Gosto de regra de negócio bem resolvida: o laudo que não pode travar, a cobran
 
 | Projeto | O que é | Stack |
 | :--- | :--- | :--- |
-| **[ApiEmployee](https://github.com/alebortone/ApiEmployee)** | API de gestão de funcionários em Clean Architecture, com JWT e Repository Pattern. | `.NET` `EF Core` `PostgreSQL` `Swagger` |
-| **[auth-manager](https://github.com/alebortone/auth-manager)** | Gerenciador de usuários e tarefas full stack, com autenticação JWT e rotas protegidas. | `NestJS` `TypeORM` `React` `Vite` |
-| **ERP agrícola** *(privado)* | Migração de um ERP em Python para NestJS + React. | `NestJS` `React` `TypeScript` |
-| **[Projetos Java · UFLA](https://github.com/alebortone/Projeitos-Java-Ufla)** | Exercícios de Programação Orientada a Objetos da faculdade. | `Java` |
+| **Liliane Ateliê** *(privado)* | Sistema de gestão para um ateliê de aluguel de vestidos e ternos: agenda de atendimentos, locações com checagem de disponibilidade, retirada e devolução, e vitrine de peças com foto. | `NestJS` `TypeORM` `PostgreSQL` `React` `MUI` `TanStack Query` `Vitest` |
+| **ERP agrícola** *(privado)* | Migração de um ERP em Python/Streamlit para NestJS + React, com testes de paridade que comparam os resultados com o sistema original. | `NestJS` `React` `PostgreSQL` `Python` |
+
+<br />
+
+## Formação
+
+- **Bacharelado em Sistemas de Informação**, Universidade Federal de Lavras (UFLA), em andamento
+- **Imersão IA for Devs**, Faculdade Full Cycle de Tecnologia (FCTech), 2026
 
 <br />
 
